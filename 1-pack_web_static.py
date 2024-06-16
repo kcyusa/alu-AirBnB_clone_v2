@@ -7,6 +7,8 @@ from os.path import isdir
 import subprocess
 import os
 
+import utils.transport
+import utils.session
 def do_pack():
     """TGZ"""
     local = Connection('localhost')
